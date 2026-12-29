@@ -4,7 +4,7 @@ The marketplace for all plugins of [Sergio's Tech](https://sergiotech.com). This
 
 | Plugin | What it does | Install |
 |---|---|---|
-| [`sergios-tech`](https://github.com/sergios-tech/sergios-tech-coder-plugin) | 18 skills from the first idea to a reviewed, tested pull request, and a loop that works through a whole batch after one approval | `/plugin install sergios-tech --marketplace sergios-tech/plugins` |
+| [`sergios-tech`](https://github.com/sergios-tech/coder-plugin) | 18 skills from the first idea to a reviewed, tested pull request, and a loop that works through a whole batch after one approval | `/plugin install sergios-tech --marketplace sergios-tech/plugins` |
 | [`st-code-display`](https://github.com/sergios-tech/code-display) | A live, read-only dashboard for your coding session | `/plugin install st-code-display --marketplace sergios-tech/plugins` |
 
 If your version doesn't know `--marketplace` yet, do it in two steps:
