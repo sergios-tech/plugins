@@ -14,11 +14,35 @@ If your version doesn't know `--marketplace` yet, do it in two steps:
 /plugin install sergios-tech@sergios-tech
 ```
 
-**Have you installed one of these plugins before?** Then you may already have this marketplace, added from `sergios-tech/code-display`. Both lists have the same name and the same plugins, so keep the one you have and leave out `--marketplace`:
+## Cannot add marketplace "sergios-tech"
 
+The full message is:
+
+```text
+Cannot add marketplace "sergios-tech": its source doesn't match its extraKnownMarketplaces entry in user or managed settings; add it from the source that entry lists, or change the entry.
 ```
+
+You already have this marketplace from its older address, `sergios-tech/code-display`, usually because of Code Display. Both addresses use the name `sergios-tech`, and only one address per name is accepted. Close the dialog with Esc and install without `--marketplace`:
+
+```text
+/plugin marketplace update sergios-tech
+/plugin install sergios-tech@sergios-tech
+/reload-plugins
+```
+
+You can keep the older address: both offer the same plugins in the same versions. If the plugin is already installed, there is nothing to install: type `/sergios-tech:` and see whether the skills appear.
+
+To switch to the new address anyway, remove the old marketplace first. **That also uninstalls every plugin that came from it, Code Display included, and deletes their saved options.**
+
+```text
+/plugin marketplace remove sergios-tech
+/plugin marketplace add sergios-tech/plugins
 /plugin install sergios-tech@sergios-tech
 ```
+
+If you use Code Display, install it again: `/plugin install st-code-display@sergios-tech`.
+
+## Problems
 
 Problems with a plugin belong in the issues of its own repository.
 
